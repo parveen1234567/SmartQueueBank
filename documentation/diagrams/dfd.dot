@@ -1,0 +1,10 @@
+digraph G { rankdir=TB; nodesep=0.5; ranksep=0.7; node [fontname="Helvetica", fontsize=12]; edge [fontname="Helvetica", fontsize=10, color="#33445c"];
+ C[shape=box,label="Customer"]; S[shape=box,label="Staff"]; A[shape=box,label="Admin"];
+ node [shape=circle, style=filled, fillcolor="#eef4ff", color="#0b5ed7"];
+ P1[label="1.0\nAuthenticate"]; P2[label="2.0\nGenerate\ntoken"]; P3[label="3.0\nManage\nqueue"]; P4[label="4.0\nNotify"]; P5[label="5.0\nAdminister\n& report"];
+ node [shape=box, style=filled, fillcolor="#fff3cd", color="#33445c"]; D1[label="D1 users /\ncustomers / staff"]; D2[label="D2 tokens /\ntoken_sequences"]; D3[label="D3 services /\ncounters / branches"]; D4[label="D4 notifications /\nqueue_history"];
+ {rank=same; C; S; A}
+ C->P1[label="credentials"]; S->P1; A->P1; P1->D1;
+ C->P2[label="branch + service"]; P2->D2[label="new token"]; D3->P2[label="rules"];
+ S->P3[label="call / start /\ncomplete / skip"]; P3->D2[label="status"]; P3->D4; P3->P4[label="queue event"]; P4->D4;
+ A->P5[label="CRUD, filters"]; P5->D3; D2->P5; }

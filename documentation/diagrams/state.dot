@@ -1,0 +1,5 @@
+digraph G { rankdir=LR; node [shape=ellipse, style=filled, fillcolor="#eef4ff", color="#0b5ed7", fontname="Helvetica"]; edge [fontname="Helvetica", fontsize=10, color="#33445c"];
+ start[shape=point]; start->WAITING[label="customer generates token"];
+ WAITING->CALLED[label="staff: call next"]; CALLED->SERVING[label="staff: start"]; SERVING->COMPLETED[label="staff: complete"];
+ CALLED->SKIPPED[label="staff: skip (absent)"]; WAITING->CANCELLED[label="customer: cancel"]; CALLED->CANCELLED[label="customer: cancel"];
+ COMPLETED[fillcolor="#d1e7dd"]; SKIPPED[fillcolor="#f8d7da"]; CANCELLED[fillcolor="#e2e3e5"]; }

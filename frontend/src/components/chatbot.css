@@ -1,0 +1,453 @@
+.smartqueue-chatbot {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 9999;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+/* Floating launcher button */
+.sq-chatbot-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 54px;
+    padding: 0 20px;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(135deg, #0b5ed7, #08408f);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 8px 24px rgba(11, 94, 215, 0.35);
+    cursor: pointer;
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.sq-chatbot-toggle:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(11, 94, 215, 0.42);
+}
+
+.sq-toggle-label {
+    letter-spacing: 0.2px;
+}
+
+/* Main Flipkart-Support-inspired clean white support window */
+.sq-chatbot-window {
+    width: 400px;
+    height: min(620px, calc(100dvh - 48px));
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 16px 44px rgba(10, 37, 64, 0.18);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Clean support header */
+.sq-chatbot-header {
+    background: #ffffff;
+    color: #0f172a;
+    padding: 13px 16px;
+    border-bottom: 1px solid #e6edf7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.sq-header-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sq-header-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: #eef4ff;
+    color: #0b5ed7;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+.sq-chatbot-header h3 {
+    margin: 0;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #0a2540;
+    line-height: 1.2;
+}
+
+.sq-chatbot-header span {
+    font-size: 11.5px;
+    color: #64748b;
+}
+
+.sq-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.sq-header-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sq-header-btn:hover:not(:disabled) {
+    background: #f1f5f9;
+    color: #0a2540;
+}
+
+.sq-header-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* Scrollable white chat canvas */
+.sq-chatbot-messages {
+    flex: 1;
+    padding: 14px 14px 16px;
+    overflow-y: auto;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sq-date-pill-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 2px;
+}
+
+.sq-date-pill {
+    background: #e9eef5;
+    color: #64748b;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 999px;
+}
+
+.sq-chat-disclaimer {
+    margin: 2px 12px 6px;
+    text-align: center;
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: #8a94a6;
+}
+
+/* Turn layout */
+.sq-chat-turn {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sq-chat-turn.ai {
+    align-items: flex-start;
+}
+
+.sq-chat-turn.user {
+    align-items: flex-end;
+}
+
+/* Bubbles */
+.sq-chat-bubble {
+    max-width: 86%;
+    padding: 11px 14px 8px;
+    border-radius: 14px;
+    font-size: 13.5px;
+    line-height: 1.48;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.sq-chat-bubble.ai {
+    background: #eef4ff;
+    color: #1e293b;
+    border-bottom-left-radius: 4px;
+}
+
+.sq-chat-bubble.ai.is-error {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.sq-chat-bubble.user {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-bottom-right-radius: 4px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.sq-bubble-text {
+    margin: 0;
+}
+
+/* Structured details inside assistant bubble */
+.sq-bubble-details {
+    margin-top: 9px;
+    padding: 8px 10px;
+    background: #ffffff;
+    border: 1px solid #dbe7fa;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sq-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 12.5px;
+    line-height: 1.35;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #e7eef9;
+}
+
+.sq-detail-row:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.sq-detail-label {
+    color: #64748b;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.sq-detail-value {
+    color: #0f172a;
+    font-weight: 600;
+    text-align: right;
+}
+
+.sq-bubble-time {
+    margin-top: 5px;
+    font-size: 10.5px;
+    color: #8a94a6;
+    text-align: right;
+}
+
+/* Clickable rectangular suggestion cards (Flipkart Support style) */
+.sq-options-card-group {
+    width: 90%;
+    background: #f5f8ff;
+    border: 1px solid #e3ecfc;
+    border-radius: 14px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sq-options-card-group.is-archived {
+    opacity: 0.62;
+}
+
+.sq-option-item {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #dce6f7;
+    border-radius: 10px;
+    padding: 11px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+}
+
+.sq-option-item:hover:not(:disabled) {
+    border-color: #0b5ed7;
+    background: #f8fbff;
+    transform: translateY(-1px);
+}
+
+.sq-option-item:disabled {
+    cursor: default;
+}
+
+.sq-option-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.sq-option-label {
+    color: #0b5ed7;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.sq-option-sublabel {
+    color: #64748b;
+    font-size: 11.5px;
+    line-height: 1.3;
+}
+
+.sq-option-arrow {
+    color: #0b5ed7;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.sq-option-item.is-danger .sq-option-label,
+.sq-option-item.is-danger .sq-option-arrow {
+    color: #dc2626;
+}
+
+.sq-option-item.is-danger:hover:not(:disabled) {
+    border-color: #dc2626;
+    background: #fef2f2;
+}
+
+.sq-option-item.is-secondary .sq-option-label,
+.sq-option-item.is-secondary .sq-option-arrow {
+    color: #334155;
+}
+
+.sq-option-item.is-secondary:hover:not(:disabled) {
+    border-color: #94a3b8;
+    background: #f8fafc;
+}
+
+/* Typing indicator */
+.sq-typing-bubble {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 14px;
+}
+
+.sq-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #0b5ed7;
+    opacity: 0.45;
+    animation: sqBounce 1.2s infinite ease-in-out;
+}
+
+.sq-dot:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.sq-dot:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.sq-typing-text {
+    font-size: 12px;
+    color: #64748b;
+    margin-left: 4px;
+}
+
+@keyframes sqBounce {
+    0%, 80%, 100% {
+        transform: translateY(0);
+        opacity: 0.4;
+    }
+    40% {
+        transform: translateY(-4px);
+        opacity: 1;
+    }
+}
+
+/* Fixed bottom chat input */
+.sq-chat-input-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    background: #ffffff;
+    border-top: 1px solid #e6edf7;
+    flex-shrink: 0;
+}
+
+.sq-chat-input-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 14px;
+    font-size: 13.5px;
+    color: #0f172a;
+    background: #f8fafc;
+    border: 1px solid #d8e3f5;
+    border-radius: 999px;
+    outline: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.sq-chat-input-form input:focus {
+    border-color: #0b5ed7;
+    background: #ffffff;
+}
+
+.sq-chat-input-form button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #0b5ed7;
+    color: #ffffff;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.sq-chat-input-form button:hover:not(:disabled) {
+    background: #08408f;
+}
+
+.sq-chat-input-form button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* Tablet & mobile responsiveness */
+@media (max-width: 576px) {
+    .smartqueue-chatbot {
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .sq-chatbot-window {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100dvh;
+        border-radius: 0;
+        border: none;
+    }
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=TB; node [shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#0b5ed7", fontname="Helvetica", fontsize=10]; edge [fontname="Helvetica", fontsize=9];
+ a[label="Customer clicks Generate"]; b[label="POST /api/tokens (JWT)"]; c[label="TokenService: validate branch, service, customer"]; d[label="Create daily sequence row\n(own transaction, duplicates ignored)"]; e[label="BEGIN: SELECT ... FOR UPDATE on token_sequences"]; f[label="next = last_value + 1; save token CD-00n"]; g[label="Write queue_history + notification; publish QueueEvent"]; h[label="COMMIT (row lock released)"]; i[label="After commit: approaching alerts, STOMP broadcast, e-mail"]; j[label="Response: token, position, ETA"];
+ a->b->c->d->e->f->g->h->i; h->j; }

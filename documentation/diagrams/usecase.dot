@@ -1,0 +1,10 @@
+digraph G { rankdir=TB; nodesep=0.25; ranksep=0.35; node [fontname="Helvetica", fontsize=12]; edge [color="#8a97ab", arrowhead=none];
+ C[label="Customer", shape=box, style=filled, fillcolor="#d1e7dd"]; S[label="Bank Staff", shape=box, style=filled, fillcolor="#fff3cd"]; A[label="Admin / Branch Manager", shape=box, style=filled, fillcolor="#f8d7da"];
+ node [shape=ellipse, style=filled, fillcolor="#eef4ff", color="#0b5ed7"];
+ c1[label="Register / Login"]; c2[label="Select branch\n& service"]; c3[label="Generate token"]; c4[label="Track live position\n& waiting time"]; c5[label="Receive e-mail\nalerts"]; c6[label="Cancel token"]; c7[label="View token\nhistory"];
+ s1[label="View counter\n& queue"]; s2[label="Call next token"]; s3[label="Start serving"]; s4[label="Complete service"]; s5[label="Skip absent\ncustomer"];
+ a1[label="Manage services"]; a2[label="Manage counters"]; a3[label="Register staff &\nassign counters"]; a4[label="Monitor queues\n& tokens"]; a5[label="View analytics\n& reports"];
+ C->c1->c2->c3->c4->c5->c6->c7 [style=invis]; S->s1->s2->s3->s4->s5 [style=invis]; A->a1->a2->a3->a4->a5 [style=invis];
+ C->c1 [style=solid]; C->c3 [style=solid]; C->c4 [style=solid]; C->c6 [style=solid]; C->c7 [style=solid]; C->c2[style=solid]; C->c5[style=solid];
+ S->s1[style=solid]; S->s2[style=solid]; S->s3[style=solid]; S->s4[style=solid]; S->s5[style=solid];
+ A->a1[style=solid]; A->a2[style=solid]; A->a3[style=solid]; A->a4[style=solid]; A->a5[style=solid]; }

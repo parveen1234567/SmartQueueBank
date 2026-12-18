@@ -1,0 +1,14 @@
+digraph G { rankdir=TB; node [shape=record, fontname="Helvetica", fontsize=10, style=filled, fillcolor="#eef4ff", color="#0b5ed7"]; edge [fontname="Helvetica", fontsize=9, color="#33445c"];
+ users[label="{users|PK id\lUK email\l full_name, password_hash\l phone, role, active\l created_at\l}"];
+ customers[label="{customers|PK id\lFK,UK user_id\l created_at\l}"];
+ staff[label="{staff|PK id\lFK,UK user_id\lUK employee_code\lFK branch_id\lFK counter_id (null)\l}"];
+ bank_branches[label="{bank_branches|PK id\lUK code\l name, address, city\l active\l}"];
+ bank_services[label="{bank_services|PK id\lUK code, UK name\l avg_service_minutes\l active\l}"];
+ counters[label="{counters|PK id\lFK branch_id\lFK service_id (null)\lUK (branch_id,name)\l active\l}"];
+ token_sequences[label="{token_sequences|PK id\lFK branch_id, FK service_id\l business_date, last_value\lUK (branch,service,date)\l}"];
+ tokens[label="{tokens|PK id\l token_number, seq\l business_date, status\lFK branch_id, service_id\lFK customer_id\lFK counter_id (null)\l created/called/started/completed_at\l version\l}"];
+ queue_history[label="{queue_history|PK id\lFK token_id\l from_status, to_status\lFK counter_id, acted_by\l note, created_at\l}"];
+ notifications[label="{notifications|PK id\lFK user_id\lFK token_id (null)\l type, message\l email_queued, read_flag\l}"];
+ users->customers[label="1:1"]; users->staff[label="1:1"]; bank_branches->counters[label="1:N"]; bank_branches->staff[label="1:N"]; bank_services->counters[label="0..1:N"];
+ counters->staff[label="1:0..1"]; bank_branches->tokens[label="1:N"]; bank_services->tokens[label="1:N"]; customers->tokens[label="1:N"]; counters->tokens[label="0..1:N"];
+ tokens->queue_history[label="1:N"]; users->notifications[label="1:N"]; tokens->notifications[label="0..1:N"]; bank_branches->token_sequences; bank_services->token_sequences; }

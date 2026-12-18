@@ -1,0 +1,8 @@
+digraph G { rankdir=TB; nodesep=0.5; ranksep=0.45; node [shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#0b5ed7", fontname="Helvetica", fontsize=12]; edge [color="#33445c", fontname="Helvetica", fontsize=10];
+ FE[label="React frontend (Vite)\nPages · AuthContext · Axios · STOMP client", fillcolor="#d1e7dd"];
+ Sec[label="Spring Security\nJWT filter + role rules"]; Ctl[label="REST controllers"]; Svc[label="Service layer\nbusiness logic + transactions"]; Repo[label="Spring Data JPA repositories"];
+ DB[label="MySQL\nsmart_queue_bank", shape=cylinder, fillcolor="#fff3cd"];
+ Evt[label="QueueEventListener\n(after commit)"]; Brk[label="STOMP broker\n/topic/queue · /topic/staff · /topic/customer"]; Mail[label="EmailService (async)"]; SMTP[label="SMTP server", shape=component, fillcolor="#e2f0d9"];
+ FE->Sec[label="REST + Bearer JWT"]; Sec->Ctl->Svc->Repo->DB;
+ Svc->Evt[label="QueueEvent"]; Evt->Brk; Brk->FE[label="WebSocket", constraint=false, color="#0b5ed7"];
+ Svc->Mail->SMTP; }
