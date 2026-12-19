@@ -111,6 +111,7 @@ Customer Registration → Banking Service Selection → Queue Token Generation �
 - OTP email delivery.
 - Email-based verification.
 - Spring Mail integration.
+- SMTP integration.
 - Brevo SMTP configuration for production email delivery.
 
 ### 🧪 Testing
@@ -146,18 +147,19 @@ Customer Registration → Banking Service Selection → Queue Token Generation �
 
 | Layer | Responsibility | Technology |
 |---|---|---|
-| Frontend | User interface and dashboards | React, Vite, JavaScript, CSS |
-| API | Business logic and REST endpoints | Java, Spring Boot |
+| Frontend | User interface and dashboards | React, Vite, JavaScript, HTML5, CSS3 |
+| API | Business logic and REST endpoints | Java, Spring Boot, Spring Web |
 | Security | Authentication and authorization | Spring Security, JWT |
 | Data Access | Database operations and entity management | Spring Data JPA, Hibernate |
 | Database | Users, queues, and application records | MySQL, TiDB Cloud |
 | Real-Time Communication | Live queue updates | WebSocket, STOMP |
 | AI Integration | AI-powered chatbot | Spring AI, Groq |
-| Email Service | OTP and email notifications | Spring Mail, Brevo SMTP |
+| Email Service | OTP and email notifications | Spring Mail, SMTP, Brevo |
 | Testing | Mocking dependencies | Mockito |
 | Containerization | Application packaging | Docker |
 | Build Management | Dependencies and project build | Maven |
 | Hosting | Frontend and backend deployment | Vercel, Render |
+| Version Control | Source code management | Git, GitHub |
 
 ### Request Flow
 
@@ -188,6 +190,8 @@ MySQL Database (TiDB Cloud)
 - Spring Mail + Brevo: Email notifications.
 - Mockito: Backend testing.
 - Docker: Containerization.
+- Maven: Dependency management and build automation.
+- Git + GitHub: Version control and source code management.
 
 ---
 
@@ -326,6 +330,7 @@ Install the following tools:
 
 ```bash
 git clone https://github.com/parveen1234567/SmartQueueBank.git
+
 cd SmartQueueBank
 ```
 
@@ -349,12 +354,17 @@ Keep real credentials private. Do not commit secrets to GitHub.
 
 ```bash
 mvn clean install
+```
+
+```bash
 mvn spring-boot:run
 ```
 
 The backend normally runs locally at:
 
+```text
 http://localhost:8080
+```
 
 ### 4. Run the Frontend
 
@@ -379,7 +389,9 @@ npm run dev
 
 The frontend normally runs at:
 
+```text
 http://localhost:5173
+```
 
 ---
 
