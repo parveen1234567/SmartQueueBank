@@ -15,13 +15,10 @@
 </p>
 
 <p align="center">
-  🌐 <a href="https://smart-queue-bank.vercel.app/">https://smart-queue-bank.vercel.app/</a>
-  <br>
-  💻 <a href="https://github.com/parveen1234567/SmartQueueBank">https://github.com/parveen1234567/SmartQueueBank</a>
-  <br>
-  ⚙️ <a href="https://smartqueuebank.onrender.com/">https://smartqueuebank.onrender.com/</a>
-  <br>
-  🩺 <a href="https://smartqueuebank.onrender.com/api/health">https://smartqueuebank.onrender.com/api/health</a>
+  <a href="https://smart-queue-bank.vercel.app/">Live Application</a> •
+  <a href="https://github.com/parveen1234567/SmartQueueBank">Source Code</a> •
+  <a href="https://smartqueuebank.onrender.com/">Backend API</a> •
+  <a href="https://smartqueuebank.onrender.com/api/health">API Health</a>
 </p>
 
 ---
@@ -501,13 +498,13 @@ Refer to the backend controllers for exact endpoint paths, HTTP methods, and req
 
 ## 🚀 Deployment
 
-| Component | Platform | URL |
+| Component | Platform | Link |
 |---|---|---|
-| Frontend | Vercel | https://smart-queue-bank.vercel.app/ |
-| Backend | Render | https://smartqueuebank.onrender.com/ |
+| Frontend | Vercel | [Live Application](https://smart-queue-bank.vercel.app/) |
+| Backend | Render | [Backend API](https://smartqueuebank.onrender.com/) |
 | Database | TiDB Cloud | Private hosted database |
-| Source Code | GitHub | https://github.com/parveen1234567/SmartQueueBank |
-| Health Check | Render | https://smartqueuebank.onrender.com/api/health |
+| Source Code | GitHub | [SmartQueueBank Repository](https://github.com/parveen1234567/SmartQueueBank) |
+| Health Check | Render | [API Health Status](https://smartqueuebank.onrender.com/api/health) |
 
 ### Production Configuration
 
