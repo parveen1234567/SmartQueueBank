@@ -1,42 +1,47 @@
 # SmartQueueBank — Smart Banking Queue Management System
 
-\<p align="center">
-&#x20; \<strong>A smart digital banking queue management platform that helps customers save time, manage service queues, and experience faster banking services.\</strong>
-\</p>
+<p align="center">
+  <strong>A smart digital banking queue management platform that helps customers save time, manage service queues, and experience faster banking services.</strong>
+</p>
 
-\<p align="center">   \<img alt="Frontend" src="[https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB?logo=react\&logoColor=black)">   \<img alt="Backend" src="[https://img.shields.io/badge/Backend-Java%20%2B%20Spring%20Boot-6DB33F?logo=springboot&logoColor=white](https://img.shields.io/badge/Backend-Java%20%2B%20Spring%20Boot-6DB33F?logo=springboot\&logoColor=white)">   \<img alt="Database" src="[https://img.shields.io/badge/Database-MySQL%20%2B%20TiDB-4479A1?logo=mysql&logoColor=white](https://img.shields.io/badge/Database-MySQL%20%2B%20TiDB-4479A1?logo=mysql\&logoColor=white)">   \<img alt="Security" src="[https://img.shields.io/badge/Security-Spring%20Security%20%2B%20JWT-green](https://img.shields.io/badge/Security-Spring%20Security%20%2B%20JWT-green)">   \<img alt="Hosting" src="[https://img.shields.io/badge/Hosting-Vercel%20%2B%20Render-black](https://img.shields.io/badge/Hosting-Vercel%20%2B%20Render-black)"> \</p>
+<p align="center">
+  <img alt="Frontend" src="https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB?logo=react&logoColor=black">
+  <img alt="Backend" src="https://img.shields.io/badge/Backend-Java%20%2B%20Spring%20Boot-6DB33F?logo=springboot&logoColor=white">
+  <img alt="Database" src="https://img.shields.io/badge/Database-MySQL%20%2B%20TiDB-4479A1?logo=mysql&logoColor=white">
+  <img alt="Security" src="https://img.shields.io/badge/Security-Spring%20Security%20%2B%20JWT-green">
+  <img alt="Testing" src="https://img.shields.io/badge/Testing-Mockito-orange">
+  <img alt="Containerization" src="https://img.shields.io/badge/Containerization-Docker-2496ED?logo=docker&logoColor=white">
+  <img alt="Hosting" src="https://img.shields.io/badge/Hosting-Vercel%20%2B%20Render-black">
+</p>
 
-\<p align="center">   \<a href="[https://smart-queue-bank.vercel.app](https://smart-queue-bank.vercel.app)">Live Application\</a> •   \<a href="[https://github.com/parveen1234567/SmartQueueBank](https://github.com/parveen1234567/SmartQueueBank)">Source Code\</a> •   \<a href="[https://smartqueuebank.onrender.com](https://smartqueuebank.onrender.com)">Backend API\</a> \</p>
+<p align="center">
+  <a href="https://smart-queue-bank.vercel.app/">Live Application</a> •
+  <a href="https://github.com/parveen1234567/SmartQueueBank">Source Code</a> •
+  <a href="https://smartqueuebank.onrender.com/">Backend API</a>
+</p>
 
 ---
 
-## 🚀 Product Overview
+## 🚀 Project Overview
 
 SmartQueueBank is a full-stack banking queue management application designed to reduce waiting time at bank branches through digital queue registration, real-time queue updates, and intelligent customer service management.
 
 The platform allows customers to generate queue tokens, monitor their queue status, and receive notifications while bank administrators and staff manage customer queues efficiently.
 
-It combines traditional banking queue operations with modern web technologies, real-time communication, and AI-powered assistance.
+It combines traditional banking queue operations with modern web technologies, real-time communication, AI-powered assistance, and secure authentication.
 
-The platform brings the key steps together:
+**Main Workflow:**
 
-> **Customer registers → Selects banking service → Generates queue token → Tracks queue status → Receives service**
-
-### Who is SmartQueueBank for?
-
-- **Customers** looking to avoid unnecessary waiting at bank branches.
-- **Bank Staff** managing customer queues and providing banking services.
-- **Administrators** monitoring branches, users, queues, and system activity.
-- **Bank Management** analyzing queue performance and customer service efficiency.
+Customer Registration → Banking Service Selection → Queue Token Generation → Live Queue Tracking → Customer Service
 
 ---
 
-## 💡 The Product Value
+## 💡 Key Benefits
 
 ### For Customers
 
-- Register and log in securely.
-- Generate digital queue tokens for banking services.
+- Secure registration and login.
+- Generate digital queue tokens.
 - View queue position and current status.
 - Track queue progress through real-time updates.
 - Receive OTP emails for authentication and verification.
@@ -60,14 +65,14 @@ The platform brings the key steps together:
 
 ---
 
-## ✨ Core Features
+## ✨ Features
 
 ### 🔐 Authentication and Security
 
 - Secure user registration and login.
 - JWT-based authentication.
 - Spring Security integration.
-- Password encryption and secure authentication.
+- Password hashing and secure authentication.
 - Role-based access control.
 - OTP email verification.
 
@@ -84,15 +89,14 @@ The platform brings the key steps together:
 - WebSocket-based communication.
 - STOMP messaging support.
 - Real-time queue status updates.
-- Live communication between the frontend and backend.
-- Improved customer awareness of queue progress.
+- Live communication between frontend and backend.
 
 ### 🤖 AI-Powered Chatbot
 
 - AI-assisted customer interaction.
 - Natural-language question handling.
 - Banking service assistance.
-- Powered by Spring AI and Groq integration.
+- Spring AI and Groq integration.
 
 ### 📊 Dashboard and Analytics
 
@@ -106,215 +110,262 @@ The platform brings the key steps together:
 
 - OTP email delivery.
 - Email-based verification.
-- SMTP integration.
+- Spring Mail integration.
 - Brevo SMTP configuration for production email delivery.
 
----
+### 🧪 Testing
 
-## 🔄 Main Queue Workflow
+- Mockito for mocking dependencies in Java tests.
+- Supports isolated testing of application components.
+- Helps test service-layer business logic without requiring actual external dependencies.
 
-```text
-Customer opens SmartQueueBank
-          ↓
-Customer registers or logs in
-          ↓
-Selects a banking service
-          ↓
-Generates a queue token
-          ↓
-System adds customer to the queue
-          ↓
-Customer tracks queue position
-          ↓
-Real-time queue updates are received
-          ↓
-Bank staff serves the customer
-          ↓
-Queue status is updated
-```
+### 🐳 Docker Containerization
 
-The system uses backend APIs and real-time communication to keep queue information updated across connected users.
+- Docker support for packaging the backend application.
+- Dockerfile-based container configuration.
+- Consistent application runtime environment.
+- Supports container-based deployment workflows.
 
 ---
 
-## 🏗️ Architecture at a Glance
+## 🔄 Application Workflow
 
-| Layer                   | Responsibility                            | Technology                 |
-| ----------------------- | ----------------------------------------- | -------------------------- |
-| Web application         | User interface and dashboards             | React, Vite                |
-| API                     | Business logic and REST endpoints         | Java, Spring Boot          |
-| Security                | Authentication and authorization          | Spring Security, JWT       |
-| Data access             | Database operations and entity management | Spring Data JPA, Hibernate |
-| Database                | Users, queues, and application records    | MySQL, TiDB Cloud          |
-| Real-time communication | Live queue updates                        | WebSocket, STOMP           |
-| AI integration          | AI-powered chatbot                        | Spring AI, Groq            |
-| Email service           | OTP and email notifications               | Spring Mail, Brevo SMTP    |
-| Hosting                 | Frontend and backend deployment           | Vercel, Render             |
+1. Customer opens SmartQueueBank.
+2. Customer registers or logs in.
+3. Customer selects a banking service.
+4. System generates a queue token.
+5. Customer is added to the service queue.
+6. Customer tracks queue position.
+7. Real-time queue updates are received.
+8. Bank staff serves the customer.
+9. Queue status is updated.
+
+---
+
+## 🏗️ System Architecture
+
+| Layer | Responsibility | Technology |
+|---|---|---|
+| Frontend | User interface and dashboards | React, Vite, JavaScript, CSS |
+| API | Business logic and REST endpoints | Java, Spring Boot |
+| Security | Authentication and authorization | Spring Security, JWT |
+| Data Access | Database operations and entity management | Spring Data JPA, Hibernate |
+| Database | Users, queues, and application records | MySQL, TiDB Cloud |
+| Real-Time Communication | Live queue updates | WebSocket, STOMP |
+| AI Integration | AI-powered chatbot | Spring AI, Groq |
+| Email Service | OTP and email notifications | Spring Mail, Brevo SMTP |
+| Testing | Mocking dependencies | Mockito |
+| Containerization | Application packaging | Docker |
+| Build Management | Dependencies and project build | Maven |
+| Hosting | Frontend and backend deployment | Vercel, Render |
 
 ### Request Flow
 
 ```text
 Customer Browser
-       ↓
+       |
+       v
 React + Vite Frontend
-       ↓ HTTPS / REST API
+       |
+       | HTTPS / REST API
+       v
 Spring Boot Backend
-       ↓
+       |
+       v
 Spring Security + JWT
-       ↓
+       |
+       v
 Spring Data JPA / Hibernate
-       ↓
+       |
+       v
 MySQL Database (TiDB Cloud)
-
-Additional Integrations:
-       ├── WebSocket / STOMP → Real-time updates
-       ├── Groq AI → AI chatbot
-       └── Brevo SMTP → Email notifications
 ```
+
+**Additional Integrations:**
+
+- WebSocket / STOMP: Real-time updates.
+- Spring AI + Groq: AI chatbot.
+- Spring Mail + Brevo: Email notifications.
+- Mockito: Backend testing.
+- Docker: Containerization.
 
 ---
 
-## 📁 Project File Structure
+## 📁 Project Structure
 
 ```text
 SmartQueueBank/
-│
-├── frontend/                       # React + Vite application
-│   ├── public/                     # Public assets
+|
+├── frontend/
+│   ├── public/
 │   ├── src/
-│   │   ├── assets/                 # Images and static resources
-│   │   ├── components/             # Reusable UI components
-│   │   ├── pages/                  # Application pages
-│   │   ├── services/               # API communication
-│   │   ├── App.jsx                 # Main React application
-│   │   └── main.jsx                # Frontend entry point
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── App.jsx
+│   │   └── main.jsx
 │   ├── package.json
 │   ├── vite.config.js
 │   └── vercel.json
 │
-├── src/                            # Spring Boot backend source
-│   └── main/
-│       ├── java/
-│       │   └── com/smartqueue/
-│       │       ├── config/         # Application configuration
-│       │       ├── controller/     # REST controllers
-│       │       ├── service/        # Business logic
-│       │       ├── repository/     # Database repositories
-│       │       ├── entity/         # JPA entities
-│       │       ├── dto/            # Data transfer objects
-│       │       ├── security/       # Authentication and security
-│       │       └── SmartQueueApplication.java
-│       └── resources/
-│           └── application.properties
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/smartqueue/
+│   │   │       ├── config/
+│   │   │       ├── controller/
+│   │   │       ├── service/
+│   │   │       ├── repository/
+│   │   │       ├── entity/
+│   │   │       ├── dto/
+│   │   │       ├── security/
+│   │   │       └── SmartQueueApplication.java
+│   │   └── resources/
+│   │       └── application.properties
+│   │
+│   └── test/
 │
-├── pom.xml                         # Maven dependencies
-├── Dockerfile                      # Backend deployment configuration
+├── pom.xml
+├── Dockerfile
 └── README.md
 ```
 
-*The structure above is a high-level project overview; adjust directory names to match the actual repository.*
+*This is a high-level structure. Keep directory and file names aligned with the actual GitHub repository.*
 
 ---
 
 ## 🧰 Technology Stack
 
-### Frontend
+### Frontend Technologies
 
-| Technology | Purpose                    |
-| ---------- | -------------------------- |
-| React      | User interface development |
-| Vite       | Frontend build tool        |
+| Technology | Purpose |
+|---|---|
+| React | User interface development |
+| Vite | Frontend development and build tool |
 | JavaScript | Frontend application logic |
-| CSS        | Responsive styling         |
-| Axios      | REST API communication     |
+| HTML5 | Web page structure |
+| CSS3 | Styling and responsive layouts |
+| Axios | REST API communication |
 
-### Backend
+### Backend Technologies
 
-| Technology        | Purpose                         |
-| ----------------- | ------------------------------- |
-| Java 17           | Backend programming language    |
-| Spring Boot 3.4.4 | Backend application framework   |
-| Spring Web        | REST API development            |
-| Spring Security   | Application security            |
-| JWT               | Token-based authentication      |
-| Spring Data JPA   | Database operations             |
-| Hibernate         | ORM framework                   |
-| Maven             | Dependency and build management |
+| Technology | Purpose |
+|---|---|
+| Java 17 | Backend programming language |
+| Spring Boot 3.4.4 | Backend application framework |
+| Spring Web | REST API development |
+| Spring Security | Application security |
+| JWT | Token-based authentication |
+| Spring Data JPA | Database operations |
+| Hibernate | Object-relational mapping |
+| Maven | Dependency and build management |
 
-### Database and Integrations
+### Database Technologies
 
-| Technology  | Purpose                   |
-| ----------- | ------------------------- |
-| MySQL       | Relational database       |
-| TiDB Cloud  | Hosted database service   |
-| WebSocket   | Real-time communication   |
-| STOMP       | Messaging protocol        |
-| Spring AI   | AI integration            |
-| Groq        | AI model service          |
-| Spring Mail | Email functionality       |
-| Brevo SMTP  | Production email delivery |
+| Technology | Purpose |
+|---|---|
+| MySQL | Relational database |
+| TiDB Cloud | Hosted database service |
 
-### Deployment
+### Real-Time Communication
 
-| Platform   | Purpose                |
-| ---------- | ---------------------- |
-| Vercel     | Frontend hosting       |
-| Render     | Backend hosting        |
+| Technology | Purpose |
+|---|---|
+| WebSocket | Real-time communication |
+| STOMP | Messaging protocol |
+
+### Artificial Intelligence
+
+| Technology | Purpose |
+|---|---|
+| Spring AI | AI integration |
+| Groq | AI model service |
+
+### Email Technologies
+
+| Technology | Purpose |
+|---|---|
+| Spring Mail | Email functionality |
+| SMTP | Email communication protocol |
+| Brevo SMTP | Production email delivery |
+
+### Testing Technologies
+
+| Technology | Purpose |
+|---|---|
+| Mockito | Mocking dependencies for unit testing |
+
+### DevOps and Deployment
+
+| Technology | Purpose |
+|---|---|
+| Docker | Application containerization |
+| Vercel | Frontend hosting |
+| Render | Backend hosting |
 | TiDB Cloud | Cloud database hosting |
-| GitHub     | Source code management |
+| Git | Version control |
+| GitHub | Source code management |
 
 ---
 
-## 🛠️ Run Locally
+## 🛠️ Installation and Local Setup
 
 ### Prerequisites
+
+Install the following tools:
 
 - Java Development Kit (JDK 17).
 - Node.js and npm.
 - Maven.
-- MySQL database.
+- MySQL database or an accessible TiDB Cloud database.
 - Git.
+- Docker (for Docker-based workflows).
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
-```powershell
+```bash
 git clone https://github.com/parveen1234567/SmartQueueBank.git
-
 cd SmartQueueBank
 ```
 
-### 2. Configure and start the backend
+### 2. Configure the Backend
 
-Configure your backend database and application settings in the appropriate application configuration file.
+Configure database and application settings using your backend configuration file or environment variables.
 
-Ensure the required environment values are configured:
+Example configuration:
 
 ```properties
-spring.datasource.url=your_database_url
-spring.datasource.username=your_database_username
-spring.datasource.password=your_database_password
+spring.datasource.url=${DB_URL}
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
 
-app.jwt.secret=your_secure_jwt_secret
+app.jwt.secret=${JWT_SECRET}
 ```
 
-Start the backend:
+Keep real credentials private. Do not commit secrets to GitHub.
 
-```powershell
+### 3. Run the Backend
+
+```bash
+mvn clean install
 mvn spring-boot:run
 ```
 
-The backend runs on the configured application port, normally `8080` locally.
+The backend normally runs locally at:
 
-### 3. Start the frontend
+http://localhost:8080
 
-Open a second terminal:
+### 4. Run the Frontend
 
-```powershell
+Open another terminal:
+
+```bash
 cd frontend
 npm install
 ```
 
-Configure the frontend API URL:
+Configure the frontend API URL in `frontend/.env`:
 
 ```env
 VITE_API_URL=http://localhost:8080/api
@@ -322,94 +373,162 @@ VITE_API_URL=http://localhost:8080/api
 
 Start the frontend:
 
-```powershell
+```bash
 npm run dev
 ```
 
-Vite will display the local application URL, usually:
+The frontend normally runs at:
 
-```text
 http://localhost:5173
+
+---
+
+## 🐳 Docker
+
+Docker is used to package the backend application into a container.
+
+A Dockerfile defines the instructions for building the backend container image.
+
+### Build Docker Image
+
+```bash
+docker build -t smartqueuebank .
 ```
 
-### Environment Configuration
+### Run Docker Container
 
-Configure production secrets through the hosting provider's environment settings.
+```bash
+docker run -p 8080:8080 smartqueuebank
+```
 
-| Configuration                | Purpose                                   |
-| ---------------------------- | ----------------------------------------- |
-| `VITE_API_URL`               | Backend API URL for the frontend          |
-| `spring.datasource.url`      | Database connection URL                   |
-| `spring.datasource.username` | Database username                         |
-| `spring.datasource.password` | Database password                         |
-| `app.jwt.secret`             | JWT signing secret                        |
-| `app.mail.enabled`           | Enables or disables email functionality   |
-| `app.mail.from`              | Sender email address                      |
-| `spring.mail.host`           | SMTP server hostname                      |
-| `spring.mail.port`           | SMTP server port                          |
-| `spring.mail.username`       | SMTP login                                |
-| `spring.mail.password`       | SMTP credential                           |
-| Groq configuration           | AI service credentials and model settings |
+**Note:** These commands assume the Dockerfile builds a runnable backend image and the application listens on port 8080. Supply the required database credentials, JWT secret, and other environment variables when running the container.
 
-Never commit production credentials, database passwords, JWT secrets, or SMTP keys to GitHub.
+---
+
+## 🧪 Mockito Testing
+
+Mockito is a Java mocking framework used to create mock objects for testing application components independently.
+
+It helps isolate business logic from database repositories and other dependencies.
+
+### Example Mockito Unit Test
+
+```java
+@ExtendWith(MockitoExtension.class)
+class ExampleServiceTest {
+
+    @Mock
+    private ExampleRepository repository;
+
+    @InjectMocks
+    private ExampleService service;
+
+    @Test
+    void shouldFindRecord() {
+
+        when(repository.findById(1L))
+                .thenReturn(Optional.of(new ExampleEntity()));
+
+        ExampleEntity result = service.findRecord(1L);
+
+        assertNotNull(result);
+
+        verify(repository).findById(1L);
+    }
+}
+```
+
+*This is an illustrative Mockito example. Replace it with actual test classes and methods from the project.*
+
+### Run Backend Tests
+
+```bash
+mvn test
+```
+
+---
+
+## ⚙️ Environment Configuration
+
+Configure production secrets through your hosting provider's environment settings.
+
+| Configuration | Purpose |
+|---|---|
+| `VITE_API_URL` | Backend API URL for the frontend |
+| `spring.datasource.url` | Database connection URL |
+| `spring.datasource.username` | Database username |
+| `spring.datasource.password` | Database password |
+| `app.jwt.secret` | JWT signing secret |
+| `app.mail.enabled` | Enables or disables email functionality |
+| `app.mail.from` | Sender email address |
+| `spring.mail.host` | SMTP server hostname |
+| `spring.mail.port` | SMTP server port |
+| `spring.mail.username` | SMTP login |
+| `spring.mail.password` | SMTP credential |
+| Groq configuration | AI service credentials and model settings |
+
+**Security Note:** Never publish production database passwords, JWT secrets, SMTP keys, or API keys.
 
 ---
 
 ## 📚 API Overview
 
-The deployed backend API base URL is:
+**Backend API Base URL:**
 
 ```text
 https://smartqueuebank.onrender.com/api
 ```
 
-| Area             | Purpose                                   |
-| ---------------- | ----------------------------------------- |
-| Authentication   | Registration, login, and OTP verification |
-| Users            | User-related operations                   |
-| Queue Management | Token generation and queue operations     |
-| Services         | Banking service management                |
-| Admin            | Administrative operations                 |
-| Analytics        | Dashboard statistics and reporting        |
-| AI Chatbot       | AI-powered assistance                     |
+| API Area | Purpose |
+|---|---|
+| Authentication | Registration, login, and OTP verification |
+| Users | User-related operations |
+| Queue Management | Token generation and queue operations |
+| Services | Banking service management |
+| Admin | Administrative operations |
+| Analytics | Dashboard statistics and reporting |
+| AI Chatbot | AI-powered assistance |
 
-Refer to the backend controllers for the exact endpoint paths, HTTP methods, and request formats.
+Refer to the backend controllers for exact endpoint paths, HTTP methods, and request formats.
 
 ---
 
 ## 🚀 Deployment
 
-| Component        | Hosting    | Link                                                                          |
-| ---------------- | ---------- | ----------------------------------------------------------------------------- |
-| Live application | Vercel     | [Open SmartQueueBank](https://smart-queue-bank.vercel.app)                    |
-| Backend API      | Render     | [Open Backend](https://smartqueuebank.onrender.com)                           |
-| Source code      | GitHub     | [SmartQueueBank Repository](https://github.com/parveen1234567/SmartQueueBank) |
-| Database         | TiDB Cloud | Private deployment resource                                                   |
+| Component | Platform | Link |
+|---|---|---|
+| Frontend | Vercel | [Live SmartQueueBank Application](https://smart-queue-bank.vercel.app/) |
+| Backend | Render | [Backend API](https://smartqueuebank.onrender.com/) |
+| Database | TiDB Cloud | Private hosted database |
+| Source Code | GitHub | [SmartQueueBank Repository](https://github.com/parveen1234567/SmartQueueBank) |
 
 ### Production Configuration
 
 - Frontend deployed using Vercel.
 - Backend deployed using Render.
 - Database hosted on TiDB Cloud.
-- Environment variables configured in Render and Vercel.
+- Environment variables configured in Vercel and Render.
 - SMTP configured through Brevo for OTP email delivery.
 - AI integration configured through Groq.
+- Docker support for backend containerization.
 
 The frontend and backend are deployed separately and communicate through the configured REST API URL.
 
 ---
 
-## ✅ Useful Commands
+## 📋 Useful Commands
 
-| Directory    | Command               | Purpose                           |
-| ------------ | --------------------- | --------------------------------- |
-| Project root | `mvn clean install`   | Build backend                     |
-| Project root | `mvn spring-boot:run` | Run backend                       |
-| Project root | `mvn test`            | Run backend tests                 |
-| `frontend`   | `npm install`         | Install frontend dependencies     |
-| `frontend`   | `npm run dev`         | Start frontend development server |
-| `frontend`   | `npm run build`       | Build frontend for production     |
-| `frontend`   | `npm run preview`     | Preview production build          |
+| Command | Purpose |
+|---|---|
+| `mvn clean install` | Clean and build backend |
+| `mvn spring-boot:run` | Run backend |
+| `mvn test` | Run backend tests |
+| `npm install` | Install frontend dependencies |
+| `npm run dev` | Start frontend development server |
+| `npm run build` | Build frontend for production |
+| `npm run preview` | Preview production frontend |
+| `docker build -t smartqueuebank .` | Build Docker image |
+| `docker run -p 8080:8080 smartqueuebank` | Run Docker container |
 
 ---
 
@@ -420,45 +539,52 @@ The frontend and backend are deployed separately and communicate through the con
 - Configure CORS for trusted frontend origins.
 - Protect administrative endpoints with role-based authorization.
 - Use HTTPS for production communication.
-- Keep SMTP credentials and AI API keys in environment variables.
+- Store SMTP credentials and AI API keys in environment variables.
 - Validate incoming API requests.
 - Use appropriate database backups and access controls.
+- Keep dependencies updated.
+- Write unit tests for important business logic.
 
 ---
 
 ## 📌 Project Information
 
-|                       |                                      |
-| --------------------- | ------------------------------------ |
-| **Project**           | SmartQueueBank                       |
-| **Domain**            | Banking Queue Management             |
-| **Architecture**      | Full-stack client-server application |
-| **Frontend**          | React + Vite                         |
-| **Backend**           | Java 17 + Spring Boot                |
-| **Database**          | MySQL + TiDB Cloud                   |
-| **Authentication**    | Spring Security + JWT                |
-| **Real-time updates** | WebSocket + STOMP                    |
-| **AI Integration**    | Spring AI + Groq                     |
-| **Email Service**     | Brevo SMTP                           |
-| **Frontend Hosting**  | Vercel                               |
-| **Backend Hosting**   | Render                               |
+| Category | Details |
+|---|---|
+| Project Name | SmartQueueBank |
+| Domain | Banking Queue Management |
+| Architecture | Full-stack client-server application |
+| Frontend | React + Vite |
+| Backend | Java 17 + Spring Boot |
+| Database | MySQL + TiDB Cloud |
+| Authentication | Spring Security + JWT |
+| ORM | Spring Data JPA + Hibernate |
+| Real-Time Updates | WebSocket + STOMP |
+| AI Integration | Spring AI + Groq |
+| Email Service | Spring Mail + Brevo SMTP |
+| Testing | Mockito |
+| Containerization | Docker |
+| Build Tool | Maven |
+| Frontend Hosting | Vercel |
+| Backend Hosting | Render |
+| Version Control | Git + GitHub |
 
 ---
 
-## 🔗 Links
+## 🔗 Project Links
 
-| Resource             | Link                                                                           |
-| -------------------- | ------------------------------------------------------------------------------ |
-| 🌐 Live application  | [SmartQueueBank](https://smart-queue-bank.vercel.app)                          |
-| 💻 GitHub repository | [SmartQueueBank Source Code](https://github.com/parveen1234567/SmartQueueBank) |
-| ⚙️ Backend API       | [smartqueuebank.onrender.com](https://smartqueuebank.onrender.com)             |
+- 🌐 **Live Application:** [SmartQueueBank](https://smart-queue-bank.vercel.app/)
+- 💻 **GitHub Repository:** [SmartQueueBank Source Code](https://github.com/parveen1234567/SmartQueueBank)
+- ⚙️ **Backend API:** [SmartQueueBank Backend](https://smartqueuebank.onrender.com/)
 
 ---
 
-## 🙌 Final Note
+## 🙌 Conclusion
 
 SmartQueueBank demonstrates how modern full-stack technologies can improve traditional banking operations through digital queue management, real-time communication, secure authentication, AI-powered assistance, and analytical reporting.
 
-The project combines Java backend development, React frontend development, relational database management, and cloud deployment into a practical banking application.
+The project combines Java backend development, React frontend development, relational database management, automated testing concepts, Docker containerization, and cloud deployment into a practical banking application.
 
-> **SmartQueueBank — Smarter Queues. Faster Banking. Better Customer Experience.**
+<p align="center">
+  <strong>SmartQueueBank — Smarter Queues. Faster Banking. Better Customer Experience.</strong>
+</p>
